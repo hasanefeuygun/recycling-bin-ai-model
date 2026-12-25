@@ -1,6 +1,6 @@
 # Recycling Bin AI Model
 
-Classifies waste from a photo. Current classes: paper, plastic.
+Classifies waste from a photo. Current classes: metal, paper, plastic.
 
 ## Setup
 
