@@ -40,3 +40,12 @@ The ESP32 and the computer must be on the same WiFi. If it can't connect, allow 
 ## Dataset
 
 Photos are from [TrashNet](https://github.com/garythung/trashnet) by Gary Thung and Mindy Yang.
+
+## Alternative model (CLIP)
+
+The `clip/` folder holds a second model for the same three classes. `server.py` and `camera.py` still use `model.pt`.
+
+- `clip.onnx`: the image half of CLIP ViT-B/32, turns a photo into 512 numbers
+- `trained_part.npz`: the small trained part, turns those numbers into metal, paper or plastic
+- `internet_photos.npz`: CLIP's numbers for the training photos, only needed to train again
+- `SOURCE.md`: sources, licences and test results
