@@ -37,3 +37,6 @@ Response:
 ```
 
 The ESP32 and the computer must be on the same WiFi. If it can't connect, allow Python through the computer's firewall.
+## Dataset
+
+Photos are from [TrashNet](https://github.com/garythung/trashnet) by Gary Thung and Mindy Yang.
